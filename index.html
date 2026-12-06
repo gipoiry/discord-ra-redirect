@@ -1,10 +1,273 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
   <head>
-    <meta http-equiv="refresh" content="0; url=https://retroachievements.org/user/Gipoiry" />
-    <title>Redirecting to Gipoiry's RetroAchievements...</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta http-equiv="refresh" content="2; url=https://retroachievements.org/user/Gipoiry" />
+    <link rel="icon" type="image/webp" href="logo_ra.webp" />
+    <title>Redirecting to Gipoiry — RetroAchievements</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #050505;
+        --surface: #0d0d0d;
+        --border: #242424;
+        --border-strong: #3a3a3a;
+        --text: #fafafa;
+        --text-muted: #9a9a9a;
+        --text-dim: #666666;
+        --track: #1c1c1c;
+        --accent: #ffffff;
+      }
+
+      html,
+      body {
+        height: 100%;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Inter, Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        position: relative;
+        overflow: hidden;
+        background-image:
+          radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.06), transparent 55%),
+          linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        background-size: 100% 100%, 40px 40px, 40px 40px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 400px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 40px 32px 32px;
+        text-align: center;
+        box-shadow:
+          0 24px 60px rgba(0, 0, 0, 0.85),
+          0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+        animation: fadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+
+      .logo-wrap {
+        width: 96px;
+        height: 96px;
+        margin: 0 auto 24px;
+        padding: 16px;
+        border-radius: 20px;
+        background: #080808;
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 0 32px rgba(255, 255, 255, 0.04);
+      }
+
+      .logo {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        user-select: none;
+        animation: subtlePulse 2.4s ease-in-out infinite;
+      }
+
+      .eyebrow {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        border: 1px solid var(--border);
+        background: #121212;
+        padding: 5px 10px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+      }
+
+      h1 {
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--text);
+        margin-bottom: 8px;
+      }
+
+      .subtitle {
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--text-muted);
+        margin-bottom: 24px;
+      }
+
+      .progress-track {
+        width: 100%;
+        height: 3px;
+        background: var(--track);
+        border-radius: 999px;
+        overflow: hidden;
+        margin-bottom: 24px;
+      }
+
+      .progress-bar {
+        width: 0%;
+        height: 100%;
+        background: var(--accent);
+        border-radius: 999px;
+        animation: fillBar 2s linear forwards;
+      }
+
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        padding: 12px 18px;
+        border-radius: 10px;
+        background: var(--accent);
+        color: #050505;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.18s ease, transform 0.15s ease;
+      }
+
+      .cta:hover {
+        background: #e5e5e5;
+      }
+
+      .cta:active {
+        transform: scale(0.99);
+      }
+
+      .cta:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      .dest {
+        margin-top: 16px;
+        font-size: 12px;
+        color: var(--text-dim);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          monospace;
+        word-break: break-all;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fillBar {
+        from {
+          width: 0%;
+        }
+        to {
+          width: 100%;
+        }
+      }
+
+      @keyframes subtlePulse {
+        0%,
+        100% {
+          opacity: 0.92;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.03);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .card,
+        .logo,
+        .progress-bar {
+          animation: none;
+        }
+        .progress-bar {
+          width: 100%;
+        }
+      }
+    </style>
   </head>
   <body>
-    <p>Mengalihkan ke profil <a href="https://retroachievements.org/user/Gipoiry">RetroAchievements Gipoiry</a>...</p>
+    <main class="card" role="main" aria-live="polite">
+      <div class="logo-wrap">
+        <img
+          src="logo_ra.webp"
+          alt="Logo RetroAchievements"
+          class="logo"
+          width="64"
+          height="64"
+        />
+      </div>
+
+      <span class="eyebrow">RetroAchievements</span>
+      <h1>Gipoiry</h1>
+      <p class="subtitle">
+        Mengalihkan ke profil RetroAchievements dalam
+        <span id="countdown">2</span> detik...
+      </p>
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-bar"></div>
+      </div>
+
+      <a class="cta" href="https://retroachievements.org/user/Gipoiry">
+        Buka Profil Sekarang
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+
+      <p class="dest">retroachievements.org/user/Gipoiry</p>
+    </main>
+
+    <script>
+      (function () {
+        var targetUrl = "https://retroachievements.org/user/Gipoiry";
+        var seconds = 2;
+        var countdownEl = document.getElementById("countdown");
+
+        var timer = setInterval(function () {
+          seconds -= 1;
+          if (countdownEl && seconds >= 0) {
+            countdownEl.textContent = String(seconds);
+          }
+          if (seconds <= 0) {
+            clearInterval(timer);
+          }
+        }, 1000);
+
+        setTimeout(function () {
+          window.location.replace(targetUrl);
+        }, 2000);
+      })();
+    </script>
   </body>
 </html>
